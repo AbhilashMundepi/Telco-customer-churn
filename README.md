@@ -1,4 +1,4 @@
-print('''
+
 Customer churn is a major challenge for telecom companies. This project focuses on analyzing customer data and building machine learning models to predict whether a customer will churn or not, helping businesses take proactive retention measures.
 
  The project covers:
@@ -149,5 +149,5 @@ Encoded categorical variables using LabelEncoder
 
  Abhilash Mundepi
  📧 Email: abhilashmundepi895@gmail.com
-''')
+
      
